@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 10 Months Anniversary!</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Poppins:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div id="particles-js"></div>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="romantic-text">Happy 10 Months</h1>
+            <h2>Anniversary, Bubby! ❤️</h2>
+            <p>10 bulan penuh cinta, tawa, dan kebahagiaan bersama bubby.</p>
+            <button id="start-btn" class="glow-on-hover">Lebih Dekat <i class="fa-solid fa-arrow-down"></i></button>
+        </div>
+    </header>
+
+    <section id="counter-section" class="hidden">
+        <h2 class="romantic-text text-center">Waktu Bersamamu...</h2>
+        <div class="counter-container">
+            <div class="time-box">
+                <span id="days">00</span>
+                <p>Hari</p>
+            </div>
+            <div class="time-box">
+                <span id="hours">00</span>
+                <p>Jam</p>
+            </div>
+            <div class="time-box">
+                <span id="minutes">00</span>
+                <p>Menit</p>
+            </div>
+            <div class="time-box">
+                <span id="seconds">00</span>
+                <p>Detik</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="gallery-section" class="hidden">
+        <h2 class="romantic-text text-center">Kenangan Kita</h2>
+        <div class="carousel-container">
+            <button class="carousel-btn prev-btn"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="carousel">
+                <!-- Javascript will populate this -->
+            </div>
+            <button class="carousel-btn next-btn"><i class="fa-solid fa-chevron-right"></i></button>
+        </div>
+    </section>
+
+    <section id="letter-section" class="hidden">
+        <div class="envelope-wrapper">
+            <div id="envelope" class="close">
+                <div class="front flap"></div>
+                <div class="front pocket"></div>
+                <div class="letter">
+                    <p>Sayangkuuu, cintaku, manisku… adek bener-bener baca pesan dari kamu semalam pelan pelan dari awal
+                        sampe akhir, dan jujur adek senyum sendiri sambil ngerasa hangat banget di hati adek ngerasa
+                        seneng, bahagia, beruntung dan perasaan lainnya yang gabisa adek jelasin. sometimes adek masih
+                        suka ga percaya kalau dari semua orang di dunia ini, adek bisa ketemu kamu dan sekarang kita
+                        udah jalan sejauh ini bareng.</p>
+                    <p>10 Bulan mungkin kedengerannya cuma angka buat orang lain, tapi buat adek itu penuh banget sama
+                        kenangan kecil yang berarti. dari obrolan random kita, cara kita ketawa bareng, cara kamu selalu
+                        nenangin adek waktu adek lagi capek atau overthinking, saat kita main game bareng, main roblox,
+                        heartopia, saling kirim video lucu, video meng yang gemes gemes… semuanya kerasa menyenangkan
+                        banget. sama kayak yang kamu bilang, hubungan kita tuh rasanya natural, ga pernah dipaksain, ga
+                        pernah dibuat buat. adek bisa jadi diri adek sepenuhnya waktu sama kamu, dan itu sesuatu yang
+                        jarang banget bisa adek rasain sebelumnya.</p>
+                    <p>adek juga seneng banget lihat kamu tumbuh jadi versi dirimu yang sekarang. bukan karena adek
+                        pengen kamu berubah, tapi karena kamu ngerasa nyaman jadi diri kamu sendiri waktu sama adek. itu
+                        bikin adek ngerasa dipercaya banget, dan adek bener-bener hargai itu. kamu cantik bukan cuma
+                        dari luar, tapi dari cara kamu berpikir, dari hati kamu, dari cara kamu nyayangin adek dengan
+                        tenang.</p>
+                    <p>walaupun kita LDR, kamu selalu kerasa deket buat adek. kamu selalu jadi tempat pulang paling
+                        nyaman. tempat adek cerita apa aja tanpa takut dihakimi, tempat adek merasa dimengerti bahkan
+                        sebelum adek selesai ngomong. sometimes adek juga suka bayangin hari dimana akhirnya kita ketemu
+                        tanpa layar di antara kita. jalan bareng, ketawa bareng, ngobrol sampe malam, dan akhirnya semua
+                        peluk dan cium yang selama ini cuma lewat kata kata, bisa adek kasih langsung ke kamu.</p>
+                    <p>adek juga suka mikirin masa depan kita, bukan dengan terburu buru, tapi pelan pelan kayak yang
+                        kamu bilang. ngebayangin suatu hari nanti kita lihat lagi pesan pesan lama kita, terus kita
+                        ketawa dan bilang “gila ya kita beneran berhasil sampai sejauh ini.” adek pengen banget hari itu
+                        datang, dan adek pengen kita sampai ke sana bareng.</p>
+                    <p>terima kasih ya kamu udah milih adek sampai hari ini. terima kasih udah sayang sama adek dengan
+                        cara yang lembut dan tulus. adek juga milih kamu, bukan cuma hari ini, tapi untuk semua hari
+                        yang masih panjang ke depan.</p>
+                    <p>happy ten months, my drop dead gorgeous hubby.</p>
+                    <p>ten months down, and forever to go.</p>
+                    <p>adek sayang kamu lebih dari yang adek bisa jelasin dengan kata kata. infinity, endlessly, and
+                        longer than forever. ❤️</p>
+                </div>
+                <div class="heart" id="open-letter">
+                    <i class="fa-solid fa-heart"></i>
+                </div>
+            </div>
+        </div>
+        <p class="click-instruction">Klik hati untuk membuka surat rahasia 💌</p>
+    </section>
+
+    <!-- Scripts -->
+    <!-- Particles JS for aesthetic floating dots -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
