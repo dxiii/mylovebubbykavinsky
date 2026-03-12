@@ -219,9 +219,13 @@ section h2 {
 
 /* Envelope Letter */
 .envelope-wrapper {
+    --env-w: 600px;
+    --env-h: 400px;
+    --env-translate: -120px;
+    --env-pad: 30px;
     position: relative;
-    width: 600px;
-    height: 400px;
+    width: var(--env-w);
+    height: var(--env-h);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -245,19 +249,19 @@ section h2 {
 }
 
 .flap {
-    border-left: 300px solid transparent; /* Half of envelope width */
-    border-right: 300px solid transparent;
-    border-bottom: 200px solid transparent; /* Half of envelope height */
-    border-top: 200px solid #ff7a9f;
+    border-left: calc(var(--env-w) / 2) solid transparent; /* Half of envelope width */
+    border-right: calc(var(--env-w) / 2) solid transparent;
+    border-bottom: calc(var(--env-h) / 2) solid transparent; /* Half of envelope height */
+    border-top: calc(var(--env-h) / 2) solid #ff7a9f;
     transform-origin: top;
     transition: transform 0.6s ease;
 }
 
 .pocket {
-    border-left: 300px solid #ff8fa3;
-    border-right: 300px solid #ff8fa3;
-    border-bottom: 200px solid #ff5c8a;
-    border-top: 200px solid transparent;
+    border-left: calc(var(--env-w) / 2) solid #ff8fa3;
+    border-right: calc(var(--env-w) / 2) solid #ff8fa3;
+    border-bottom: calc(var(--env-h) / 2) solid #ff5c8a;
+    border-top: calc(var(--env-h) / 2) solid transparent;
     border-radius: 0 0 10px 10px;
 }
 
@@ -271,7 +275,7 @@ section h2 {
     border-radius: 10px;
     box-shadow: 0 2px 5px rgba(0,0,0,0.1);
     transition: transform 0.6s ease, top 0.6s ease;
-    padding: 30px;
+    padding: var(--env-pad);
     z-index: 2;
     text-align: left; /* Changed to left for longer text */
     overflow-y: auto;
@@ -302,7 +306,7 @@ section h2 {
 }
 
 #envelope.open .letter {
-    transform: translateY(-120px);
+    transform: translateY(var(--env-translate));
     z-index: 4;
 }
 
@@ -338,11 +342,82 @@ section h2 {
     60% { transform: translateY(-5px); }
 }
 
-@media (max-width: 600px) {
+/* Responsive Design */
+
+/* Tablet (up to 1024px) */
+@media (max-width: 1024px) {
+    .hero-content h1 { font-size: 4rem; }
+    .hero-content h2 { font-size: 2rem; }
+    section h2 { font-size: 3rem; }
+    .envelope-wrapper {
+        --env-w: 480px;
+        --env-h: 320px;
+        --env-translate: -100px;
+    }
+}
+
+/* Mobile Large (up to 768px) */
+@media (max-width: 768px) {
+    .hero-content {
+        padding: 30px 20px;
+        width: 90%;
+    }
     .hero-content h1 { font-size: 3.5rem; }
     .hero-content h2 { font-size: 1.8rem; }
-    .carousel-btn { width: 40px; height: 40px; font-size: 1.2rem; }
+    .hero-content p { font-size: 1rem; }
+    section h2 { font-size: 2.5rem; }
+    
+    .counter-container { gap: 15px; }
+    .time-box {
+        min-width: 100px;
+        padding: 15px 20px;
+    }
+    .time-box span { font-size: 2.5rem; }
+    
+    .envelope-wrapper {
+        --env-w: 400px;
+        --env-h: 266px;
+        --env-translate: -80px;
+        --env-pad: 20px;
+    }
+    .letter p { font-size: 0.9rem; margin-top: 8px; }
+}
+
+/* Mobile Small (up to 480px) */
+@media (max-width: 480px) {
+    .hero-content {
+        padding: 20px 15px;
+        width: 95%;
+    }
+    .hero-content h1 { font-size: 2.8rem; }
+    .hero-content h2 { font-size: 1.5rem; }
+    .hero-content p { font-size: 0.9rem; margin-bottom: 25px; }
+    .glow-on-hover { width: 200px; height: 45px; font-size: 1rem; }
+    
+    section { padding: 80px 15px; }
+    section h2 { font-size: 2rem; margin-bottom: 30px; }
+    
+    .time-box {
+        min-width: 80px;
+        padding: 10px 15px;
+    }
+    .time-box span { font-size: 2rem; }
+    .time-box p { font-size: 1rem; }
+    
+    .carousel-container { max-width: 100%; }
+    .carousel { width: 240px; }
+    .carousel-card h3 { font-size: 1.5rem; }
+    .carousel-card img { height: 200px; }
+    .carousel-btn { width: 35px; height: 35px; font-size: 1rem; }
     .prev-btn { left: 0px; }
     .next-btn { right: 0px; }
-    section h2 { font-size: 2.5rem; }
+    
+    .envelope-wrapper {
+        --env-w: 280px;
+        --env-h: 186px;
+        --env-translate: -60px;
+        --env-pad: 15px;
+    }
+    .letter p { font-size: 0.8rem; margin-top: 6px; line-height: 1.4; }
+    .click-instruction { font-size: 1rem; text-align: center; }
 }
